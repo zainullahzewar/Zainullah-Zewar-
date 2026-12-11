@@ -1,2 +1,1 @@
-# Zainullah-Zewar-
-Zainullah Zewar Khan 
+Zainullah-Zewar
